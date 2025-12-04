@@ -1,0 +1,25 @@
+Descrição narrativa; 
+
+Realize a leitura de 10 idades ao final mostre
+a)Soma
+b)Média
+c)Quantidade acima da Média
+d)Mais velho
+e)Mais jovem
+
+1)peça um valor inteiro positivo e anote em um papel ou em outro lugar e acumule ele;
+2)repita esse processo mais 9 vezes
+3)informe o valor acumulado referente a soma das 10 idades
+4)pegue o valor acumulado e divida por 10 e anote o resultado
+5)informe o resultado anotado referente ao valor acumulado dividido 10
+6)compare o resutado da media anotado verificando se ele é maior que o vlaor de cada uma das idades informadas, caso seja maior, contabilize os vlaores acima da Média
+7) infrome o vlaor contabilizado referente  a quantidade de idades acimas da media
+8) compare cada um dos valores informados para a idade e anote o menor valor
+9) informe o valor anotado para o menor valor
+10) compare cada um dos valores informados para a idade, e anote o maior valor
+11) informe o valor anotado para o maior valor
+
+
+
+
+

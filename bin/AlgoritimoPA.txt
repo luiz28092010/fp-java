@@ -1,0 +1,9 @@
+Escolha uma pessoa aleatora e veja e ela vai ou não passar na matéria de logica de programção
+
+;
+
+1) Veja qual vai ser o aluno
+2) Abra o seu boletim
+3) Veja quantas notas D o aluno possui e acumule a quantidade de nota D;
+4) Informe o valor aculmulado de notas D na matéria de lógica;
+5) Se o aluno possuir acumulado 2 ou mais D's avise ele que ele será reprovado ou caso contrario se ele tiver 1 D ou menos avise que ele esta aprovado.
